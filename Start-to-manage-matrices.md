@@ -16,22 +16,29 @@ The struct matrix is a truly lightweight design that allows you to manage matric
 ### With this library create a matrix is easy and performing.
 
 This is the function that lets you create a matrix with undefined values:
+
 `struct matrix *creatematr(size_t rows, size_t cols)`
+
 This function returns a type matrix structure
 
 This is the function that lets you create an empty array filled with zeros:
+
 `struct matrix *createemptymatr(size_t rows, size_t cols)`
+
 This function returns a type matrix structure
 
 # How to access to a matrix
 ### With this library access to a matrix is easy and performing.
 
 This feature allows you to access the r-th row item and the c-th col item of a 'matr' matrix:
+
 `double * elementAt(struct matrix * matr, size_t rowIndex, size_t colIndex)`
+
 This function returns the value of the matrix at r-th row and c-th col
 
 # Destroy a matrix
 ### It's important to destroy the allocated matrix.
 
 Simply, this function clean the data and structure:
+
 `void destroymatr(struct matrix* matr)`
