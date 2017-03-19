@@ -1,6 +1,7 @@
 # With that kind of Matrix structure I will work?
 ### struct matrix
 The struct matrix is a truly lightweight design that allows you to manage matrices in the easiest and fastest way. It's composed by 3 data:
+
 `struct matrix {`
 
 `	size_t rows; //how many rows have this matrix?`
